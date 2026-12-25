@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LalyRos: confección textil, tapicería profesional y talabartería artesanal. Cotizaciones y tienda en línea.">
+    <meta property="og:title" content="LalyRos — Confección, Tapicería y Talabartería">
+    <meta property="og:description" content="Tradición artesanal y acabados duraderos en textiles, cueros y restauración de mobiliario.">
+    <meta property="og:type" content="website">
+    <title>LalyRos | Confección, Tapicería y Talabartería</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Header y Navegación -->
+    <header>
+        <div class="nav-container">
+            <img class="icono" src="imagenes/Lalyros.PNG" alt="Logo de la empresa" >
+            <a href="#" class="logo">Laly<span>Ros</span></a>
+            <div class="menu-toggle" id="mobile-menu">
+                ☰
+            </div>
+            <ul class="nav-links">
+                <li><a href="#">🏠Inicio</a></li>
+                <li><a href="#servicios">⚙️Servicios</a></li>
+                <li><a href="tienda.html">🛒Tienda</a></li>
+                <li><a href="#contacto">👤Contacto</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+    <!-- Sección Hero -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <img class="hero-fondo" src="imagenes/Fondo.jpg" ></img>
+            <h1>Excelencia en <span>Confección, Tapicería y Talabartería</span></h1>
+            <p>Fusionamos la tradición artesanal con la durabilidad para ofrecerte acabados de primera calidad en textiles, cueros y restauración de mobiliario.</p>
+            <a href="#contacto" class="btn">Contactanos</a>
+        </div>
+    </section>
+
+    <!-- Sección de Servicios -->
+    <section id="servicios">
+        <h2 class="section-title">Nuestros Servicios</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>Tapicería Profesional</h3>
+                <p>Restauración y revestimiento de mobiliario clásico y moderno. Devolvemos la comodidad y la elegancia a tus espacios con materiales altamente resistentes.</p>
+            </div>
+            <div class="service-card">
+                <h3>Talabartería y Cueros</h3>
+                <p>Trabajos artesanales en cuero genuino. Confección a medida de accesorios, artículos de montura, marroquinería y piezas de alta durabilidad.</p>
+            </div>
+            <div class="service-card">
+                <h3>Confección Textil</h3>
+                <p>Fabricación de piezas textiles a medida para comercios, hogares e industrias. Diseños personalizados adaptados a tus requerimientos exactos.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Catálogo / Muestra de Trabajos -->
+    <section id="catalogo" class="catalog-preview" style="max-width: 100%;">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <h2 class="section-title">Trabajos Destacados</h2>
+            <div class="catalog-grid">
+                <div class="catalog-item">
+                    <img src="imagenes/Fondo.jpg" alt="Tapicería de Sofá">
+                    <div class="catalog-info">
+                        <h4>Tapicería de Sillones</h4>
+                        <p>Renovación integral de diseño y estructura en alta gama.</p>
+                    </div>
+                </div>
+                <div class="catalog-item">
+                    <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=600&q=80" alt="Talabartería en Cuero">
+                    <div class="catalog-info">
+                        <h4>Marroquinería y Talabartería</h4>
+                        <p>Piezas exclusivas trabajadas a mano en cuero vacuno.</p>
+                    </div>
+                </div>
+                <div class="catalog-item">
+                    <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=600&q=80" alt="Confección Textil">
+                    <div class="catalog-info">
+                        <h4>Confección a Medida</h4>
+                        <p>Textiles institucionales y residenciales de gran formato.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Contacto -->
+    <section id="contacto">
+        <h2 class="section-title">Ponte en Contacto</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Hablemos de tu próximo proyecto</h3>
+                <p>¿Tienes una idea, necesitas restaurar un mueble o requieres una cotización para confección textil? Escríbenos y te responderemos a la brevedad.</p>
+               <address>
+                <p><strong>📍 Ubicación:</strong> Calle Cuartel entre 16 y 17 norte edificio 170</p>
+                <p><strong>📞 Teléfono:</strong> <a href="tel:+5358098891">+53 5809 8891</a></p>
+                <p><strong>✉️ Email:</strong> <a href="mailto:yeinierrosales96@gmail.com">yeinierrosales96@gmail.com</a></p>
+               </address>
+           </div>
+            <form id="contactForm">
+                <div class="form-group">
+                    <input type="text" id="name" placeholder="Tu Nombre" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="Tu Correo Electrónico" required>
+                </div>
+                <div class="checkbox">
+                    <input type="checkbox" id="tapiceria" name="tapiceria" >
+                    <label for="tapiceria">Tapiceria</label>
+                </div>
+                <div class="checkbox">
+                    <input type="checkbox" id="talabarteria" >
+                    <label for="talabarteria">Talabarteria</label>
+                    </div>
+                <div class="checkbox">
+                    <input type="checkbox" id="confeccion" >
+                    <label for="confeccion">Confeccion Textil</label>
+                </div>
+                <div class="pais">
+                    <label for="pais">Pais</label>
+                    <select id="pais" name= "pais">
+                        <option value="">Seleccione un pais</option>
+                        <option value="us">🇺🇸 Estados Unidos</option>
+                        <option value="es">🇪🇸 España</option>
+                        <option value="cu">🇨🇺 Cuba</option>
+                        <option value="pk">🇵🇰 Pakistan</option>
+                        <option value="uk">🇬🇧 Reino Unido</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" placeholder="Cuéntanos sobre tu proyecto o necesidad..." required></textarea>
+                </div>
+                <button type="submit" class="btn" style="width: 100%; border: none; cursor: pointer;">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+    </main>
+    
+    <div class="redes">
+        <a class="facebook"  href="#" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook" aria-hidden="true"></i></a>
+        <a class="instagram" href="#" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+        <a class="whatsapp"  href="https://wa.me/5358098891" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+        <a class="telegram"  href="#" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><i class="fab fa-telegram" aria-hidden="true"></i></a>
+        <a class="google"    href="https://maps.google.com"  target="_blank" rel="noopener noreferrer" aria-label="Ubicación en Google Maps"><i class="fab fa-google" aria-hidden="true"></i></a>
+    </div>
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 LalyRos - Confección Textil, Tapicería y Talabartería. Todos los derechos reservados.</p>
+    </footer>
+        
+</body>
+
+</html>
